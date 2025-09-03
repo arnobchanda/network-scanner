@@ -1,0 +1,11 @@
+[project]
+name = "network-scanner"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pick>=2.4.0",
+    "python-nmap>=0.7.1",
+    "zeroconf>=0.147.0",
+]
